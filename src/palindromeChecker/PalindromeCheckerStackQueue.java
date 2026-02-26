@@ -16,7 +16,7 @@ public class PalindromeCheckerStackQueue {
             queue.enqueue(s.charAt(i));
         }
         for(int i = 0; i < str.length(); i++){
-            char cS = stack.pop(); *
+            char cS = stack.pop();
             char cQ = queue.dequeue();
             if(cS!=cQ){
                 return false;
