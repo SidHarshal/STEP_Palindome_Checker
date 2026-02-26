@@ -36,13 +36,13 @@ public class PalindromeCheckerStringRev {
                 String s = revString(str);
                 boolean result = checker(s, str);
                 if (result) {
-                    System.out.println("The String is a Palindrome");
+                    System.out.println("The String is a Palindrome ");
                 } else {
-                    System.out.println("The String is not Palindrome");
+                    System.out.println("The String is not Palindrome ");
                 }
             }
         }
         System.out.println("Thanks For Using The App");
-        System.out.println("Exiting");
+        System.out.println("Exiting...");
     }
 }
