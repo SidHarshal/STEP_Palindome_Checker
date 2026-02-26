@@ -49,7 +49,7 @@ public class PalindromeCheckerHardCoded {
             }
         }
         System.out.println("Thanks For Using The App");
-        System.out.println("Exiting");
+        System.out.println("Exiting...");
 
     }
 
